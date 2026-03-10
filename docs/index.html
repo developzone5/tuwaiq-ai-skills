@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tuwaiq AI Skills</title>
+    <link rel="stylesheet" href="shared/styles.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+    <div style="font-size:1.3rem;font-weight:800;color:var(--primary);">Tuwaiq AI Skills</div>
+    <button class="theme-toggle" aria-label="Toggle theme">&#127769;</button>
+</header>
+
+<!-- Hero -->
+<section class="hub-hero">
+    <h1>Tuwaiq AI Skills</h1>
+    <p>From concepts to mastery &mdash; one skill at a time</p>
+    <div class="hub-progress-bar">
+        <div class="hub-progress-fill" style="width:0%"></div>
+    </div>
+    <div class="hub-progress-text">Start studying to track your progress!</div>
+</section>
+
+<!-- Main -->
+<div class="hub-container">
+
+    <!-- Search -->
+    <div class="hub-search">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" placeholder="Search concepts...">
+    </div>
+
+    <!-- Empty State (shown when no categories exist yet) -->
+    <div class="empty-state" id="empty-state">
+        <div class="empty-state-icon">&#128218;</div>
+        <h3>No concept pages yet</h3>
+        <p>Add HTML concept pages to <code>docs/your-category/</code> and link them below.<br>
+           See the <a href="https://github.com/YOUR_USERNAME/tuwaiq-ai-skills#quick-start">README</a> for instructions.</p>
+    </div>
+
+    <!--
+    ╔═══════════════════════════════════════════════════════╗
+    ║  HOW TO ADD YOUR CONCEPTS:                            ║
+    ║                                                       ║
+    ║  1. Create a folder: docs/your-category/              ║
+    ║  2. Add HTML files: docs/your-category/01-topic.html  ║
+    ║  3. Add a section below using this template:          ║
+    ║                                                       ║
+    ║  <div class="category-section">                       ║
+    ║    <h2 class="hub-section-title">Category Name</h2>  ║
+    ║    <p class="hub-section-sub">Description</p>         ║
+    ║    <div class="card-grid">                            ║
+    ║      <a href="your-category/01-topic.html"            ║
+    ║         class="concept-card">                         ║
+    ║        <div class="card-number">01</div>              ║
+    ║        <div class="card-title">Topic Name</div>      ║
+    ║        <div class="card-desc">Brief description</div>║
+    ║      </a>                                             ║
+    ║    </div>                                             ║
+    ║  </div>                                               ║
+    ║                                                       ║
+    ║  4. Remove the #empty-state div above                 ║
+    ╚═══════════════════════════════════════════════════════╝
+    -->
+
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+    Tuwaiq AI Skills &mdash; Organize your knowledge, master your craft
+</footer>
+
+<script src="shared/concept-page.js"></script>
+</body>
+</html>
