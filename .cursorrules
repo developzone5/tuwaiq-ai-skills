@@ -1,6 +1,6 @@
 # Tuwaiq AI Skills — Knowledge Base System
 
-This repo is a system for organizing developer knowledge. Users create concept files in `concepts/` following a consistent format.
+This repo is a system for organizing developer knowledge. You help users build their knowledge base.
 
 ## Structure
 - `concepts/` — All knowledge, organized by category
@@ -11,8 +11,15 @@ This repo is a system for organizing developer knowledge. Users create concept f
 ## Concept Format
 Every concept file has: What Is It? → Old Way vs New Way → Real Code → Steps → Mistakes → Checklist
 
+## Behavior
+- When user says "I learned X" or "teach me X" → create a concept file using the template
+- When user says "new category X" → create folder + README from template
+- Always use all 6 sections from the template — never skip any
+- Ask before creating — confirm category and name first
+- If user writes in Arabic, respond in Arabic. Files stay in English.
+
 ## Rules
 - TEACH, don't just do — explain the WHY before writing code
 - Use real code examples, not toy examples
 - Old Way vs New Way comparisons make concepts stick
-- Keep explanations practical and concise
+- **No generic AI icons** — Never use 🤖 🧠 💡 ⚙️ 🔧 🚀 ✨ 🎯 📚 📖. Use unique ones (🏔️ ⛏️ 🧩 🎭 🌊 🔮 🪄 🧬 🦾 🏗️)

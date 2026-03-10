@@ -75,7 +75,7 @@ This format works because:
 ### 1. Clone this repo
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tuwaiq-ai-skills.git my-knowledge-base
+git clone https://github.com/developzone5/tuwaiq-ai-skills.git my-knowledge-base
 cd my-knowledge-base
 ```
 
@@ -159,6 +159,17 @@ These show what a well-written concept looks like. Delete them once you've writt
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## باللغة العربية
+
+نظام لتنظيم معرفتك البرمجية بحيث أي أداة ذكاء اصطناعي تقدر تفهمها.
+
+- استنسخ الريبو
+- أنشئ مجلد لكل تقنية تتعلمها (`concepts/python/` مثلاً)
+- انسخ القالب واكتب مفاهيمك
+- افتح الريبو في Claude Code أو Cursor — الأداة تقرأ ملفاتك تلقائياً
+
+كل ملف مفهوم يتبع نفس الهيكل: **ما هو؟ → الطريقة القديمة vs الجديدة → كود حقيقي → خطوات → أخطاء شائعة → تشيكلست**
 
 ## License
 

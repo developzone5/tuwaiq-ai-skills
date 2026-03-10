@@ -6,7 +6,7 @@ Step-by-step instructions to set up your own knowledge base using the Tuwaiq AI 
 
 ```bash
 # Option A: Clone (for personal use)
-git clone https://github.com/YOUR_USERNAME/tuwaiq-ai-skills.git my-skills
+git clone https://github.com/developzone5/tuwaiq-ai-skills.git my-skills
 cd my-skills
 
 # Option B: Fork on GitHub (if you want to contribute back)
